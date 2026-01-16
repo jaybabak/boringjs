@@ -1,0 +1,24 @@
+{
+  "name": "@boringjs/boring-cli",
+  "version": "0.1.0",
+  "bin": {
+    "boring": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@boringjs/boring-server": "0.1.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7"
+  }
+}
